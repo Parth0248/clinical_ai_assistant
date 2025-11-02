@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python.exe -m pip install:*)",
+      "Bash(dir:*)",
+      "Bash(python.exe:*)",
+      "Bash(python app.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
