@@ -7,8 +7,9 @@
 
 **CMPE 256 Recommender Systems - Data Science Hackathon**  
 **San José State University - Fall 2025**  
-**Professor: Chandrasekar Vuppalapati**
+**Team Members**: Parth Maradia(019104527), Kalhar Patel(019140511), Abhishek Darji(019113471)
 
+[Demo Video](https://drive.google.com/file/d/1_wFmjz2ozXB2D5stQ1Mb1yokZ0sjgNL9/view?usp=sharing)
 ---
 
 ## 🎯 Project Overview
@@ -22,6 +23,8 @@ The **Clinical AI Assistant** is an advanced Retrieval-Augmented Generation (RAG
 - ✅ **Real-Time**: Responses in < 3 seconds
 - ✅ **Interactive UI**: User-friendly web interface
 - ✅ **RESTful API**: Programmatic access
+
+<img width="1919" height="993" alt="image" src="https://github.com/user-attachments/assets/c2a6e16e-a691-4c67-a145-6614cf1a87c4" />
 
 ---
 
@@ -135,14 +138,6 @@ $env:GROQ_API_KEY="your-key"
 - **University**: San José State University  
 - **Semester**: Fall 2025
 - **Hackathon**: November 01-02, 2025
-
----
-
-## 📞 Support
-
-**Professor**: Chandrasekar Vuppalapati  
-**Email**: chandrasekar.vuppalapati@sjsu.edu
-
 ---
 
 **Made with ❤️ for SJSU CMPE 256**
